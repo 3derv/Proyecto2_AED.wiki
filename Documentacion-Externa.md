@@ -1,6 +1,9 @@
 # Descripción del problema
 Se deberá construir una calculadora la cual podrá evaluar expresiones de cualquier longitud, para ello enviará la operación a un servidor y este la colocará la expresión en un árbol de expresión binaria y se evaluará el árbol de expresiones, el orden de evaluación de los operadores debe seguir el mismo orden que usa java, la calculadora se mostrará en una interfaz web sencilla, donde se contará con un espacio para ingresar la operación, un botón de enviar y un espacio para ver el resultado de la operación. El operador debe tener un registro de las operaciones de cada cliente en un archivo .csv, y el cliente puede ser capaza de consultar sus operaciones, para ello tendrá un botón para mandar a realizar la consulta y un espacio para desplegar una tabla con su contenido.
 
+# Diagrama de clases
+https://ibb.co/MD02hH9
+
 # Descripción de las estructuras de datos utilizadas
 ## Lista enlazada
 Se crea una lista enlazada desde la clase Pila(), esta hace uso de la clase nodo para agregar nodos y la información de ellos dependerá del constructor que vayan a usar a función la cantidad de parámetros que se pasen, de su la razón de que la lista sea enlazada es para la facilidad que se tiene con una lista enlazada el manejar una cantidad ilimitada de elementos así como la optimización para almacenar los datos de la operación en la memoria, ya que se manejaran como una pila según la estructura LIFO entonces los nodos se irán agregando al inicio (en la cabeza de la fila) y para sacarlos es sólo cuestión de devolver la cabeza.
